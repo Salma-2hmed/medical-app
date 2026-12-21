@@ -1,0 +1,60 @@
+{
+  "doctors": [
+    {
+      "id": "1",
+      "name": "Dr. Ahmed Ali",
+      "specialty": "Cardiology",
+      "image": "https://i.pravatar.cc/300?img=12",
+      "description": "Cardiology specialist at our clinic.",
+      "days": [
+        "Sunday",
+        "Tuesday"
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Dr. Mona Samir",
+      "specialty": "Dermatology",
+      "image": "https://i.pravatar.cc/300?img=5",
+      "description": "Dermatology specialist at our clinic.",
+      "days": [
+        "Monday",
+        "Wednesday"
+      ]
+    },
+    {
+      "id": "3",
+      "name": "Dr. Omar Hassan",
+      "specialty": "Dentistry",
+      "image": "https://i.pravatar.cc/300?img=53",
+      "description": "Dentistry specialist at our clinic.",
+      "days": [
+        "Saturday",
+        "Thursday"
+      ]
+    },
+    {
+      "id": "4",
+      "name": "Dr. Sara Adel",
+      "specialty": "Pediatrics",
+      "image": "https://i.pravatar.cc/300?img=47",
+      "description": "Pediatrics specialist at our clinic.",
+      "days": [
+        "Sunday",
+        "Wednesday"
+      ]
+    },
+    {
+      "id": "5",
+      "name": "Dr. Khaled Nabil",
+      "specialty": "Cardiology",
+      "image": "https://i.pravatar.cc/300?img=60",
+      "description": "Cardiology specialist at our clinic.",
+      "days": [
+        "Monday",
+        "Thursday"
+      ]
+    }
+  ],
+  "appointments": []
+}
